@@ -11,3 +11,9 @@ Servidor Laravel que administra la base de datos, autenticaci?n, cat?logo, pedid
 5. Inicia php artisan serve --port=8000.
 
 El cat?logo p?blico est? en /api/catalogo/productos; las operaciones administrativas requieren un token. Mant?n las credenciales ?nicamente en .env.
+
+## Repositorios del sistema
+
+- [Administrador](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable)
+- [API](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable_API)
+- [Cliente](https://github.com/Delicsyd/Distribuidora_de_Agua_Potable_Cliente)
